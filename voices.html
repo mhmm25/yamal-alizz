@@ -1,0 +1,131 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#052b27"><meta name="description" content="يا مال العز — سجّل رسالتك الصوتية لجنود الوطن واستمع لرسائل الآخرين."><title>يا مال العز — رسائل صوتية لجنود الوطن</title><link rel="icon" href="assets/mark.svg"><script src="site-settings.js"></script>
+<style>
+@font-face{font-family:Ar;src:url(assets/arabic.ttf)}@font-face{font-family:Kufi;src:url(assets/kufi.ttf)}
+:root{--bg:#052b27;--bg2:#073f36;--g:#14b88a;--gold:#e8c46a;--tx:#eafaf4;--mut:#9cc9bd}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font-family:Ar,Tahoma,sans-serif;background:radial-gradient(1200px 700px at 80% -10%,#0b6a56 0,transparent 60%),var(--bg);color:var(--tx);line-height:1.8;overflow-x:hidden}
+h1,h2,h3{font-family:Kufi,Ar,sans-serif;line-height:1.35}
+.ticker{background:#031f1c;border-bottom:1px solid #14b88a33;overflow:hidden;white-space:nowrap;color:var(--gold);font-size:.9rem;padding:.3rem 0}
+.ticker div{display:inline-block;animation:tick 40s linear infinite}.ticker:hover div{animation-play-state:paused}
+@keyframes tick{to{transform:translateX(50%)}}
+header{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:.7rem 5vw;background:#052b27cc;backdrop-filter:blur(10px)}
+.logo{font-family:Kufi;font-size:1.4rem;color:var(--gold);text-decoration:none}
+nav a{color:var(--tx);text-decoration:none;margin-inline-start:1.2rem;opacity:.85;transition:.2s}nav a:hover{color:var(--gold);opacity:1}
+#snd{background:none;border:1px solid #14b88a66;color:var(--tx);border-radius:99px;padding:.2rem .7rem;cursor:pointer;margin-inline-start:1rem}
+section{padding:5rem 6vw;position:relative}
+.hero{min-height:88vh;display:grid;grid-template-columns:1.1fr 1fr;gap:2rem;align-items:center}
+.hero h1{font-size:clamp(3rem,8vw,6rem);color:var(--gold);text-shadow:0 0 40px #e8c46a55}
+.hero .sub{font-size:1.4rem;color:var(--g);margin:.5rem 0 1.2rem}
+.btn{display:inline-block;font:inherit;font-weight:700;border:0;border-radius:99px;padding:.8rem 1.8rem;cursor:pointer;text-decoration:none;transition:.25s;margin:.3rem .3rem .3rem 0}
+.gold{background:linear-gradient(135deg,#f3d98b,#c99a2e);color:#173b2f;box-shadow:0 8px 30px #e8c46a33}.gold:hover{transform:translateY(-3px);box-shadow:0 12px 40px #e8c46a66}
+.out{background:transparent;color:var(--tx);border:1px solid var(--g)}.out:hover{background:#14b88a22}
+.stats{display:flex;gap:2.5rem;margin-top:2rem}.stats b{display:block;font:700 2.4rem Kufi;color:var(--gold)}.stats span{color:var(--mut)}
+.visual{position:relative;display:grid;place-items:center}
+.flag{font-size:7rem;display:inline-block;transform-origin:0 100%;animation:wave 3s ease-in-out infinite;filter:drop-shadow(0 10px 20px #0008)}
+@keyframes wave{0%,100%{transform:rotate(-4deg) skewY(-3deg)}50%{transform:rotate(3deg) skewY(4deg) scaleX(.96)}}
+.map{width:min(100%,520px);filter:drop-shadow(0 0 25px #14b88a88)}
+.map path{fill:#0b5b4a55;stroke:var(--g);stroke-width:2;stroke-dasharray:900;animation:draw 4s ease forwards,glow 3s ease-in-out 4s infinite}
+@keyframes draw{from{stroke-dashoffset:900}to{stroke-dashoffset:0}}@keyframes glow{50%{fill:#14b88a55}}
+.map circle{fill:var(--gold);animation:ping 2s infinite}.map circle:nth-of-type(2){animation-delay:.6s}.map circle:nth-of-type(3){animation-delay:1.2s}
+@keyframes ping{0%{r:3;opacity:1}100%{r:14;opacity:0}}
+.visual .flag{position:absolute;top:8%;inset-inline-start:6%}
+.quote{text-align:center;font:italic 1.5rem Kufi;color:var(--gold);margin-top:2rem}
+.head{text-align:center;margin-bottom:2.5rem}.head h2{font-size:2.4rem;color:var(--gold)}.head p{color:var(--mut)}
+.card{background:linear-gradient(160deg,#0a4a3dcc,#073f36cc);border:1px solid #14b88a44;border-radius:22px;padding:1.6rem;max-width:760px;margin:auto}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;max-width:960px;margin:auto}
+select,input[type=text]{width:100%;font:inherit;padding:.7rem;border-radius:12px;border:1px solid #14b88a66;background:#031f1c;color:var(--tx);margin:.4rem 0 1rem}
+.steps{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:1rem}.steps div{flex:1;min-width:160px;color:var(--mut)}.steps b{display:inline-grid;place-items:center;width:2rem;height:2rem;border-radius:50%;background:var(--g);color:#032;margin-inline-end:.5rem}
+.rec{display:grid;place-items:center;margin:1rem 0}
+#mic{width:110px;height:110px;border-radius:50%;border:0;font-size:2.8rem;cursor:pointer;background:radial-gradient(circle,#1fe0a8,#0d8a68);color:#fff;position:relative;transition:.2s;box-shadow:0 0 0 0 #14b88a99;animation:pulse 2.4s infinite}
+#mic:hover{transform:scale(1.07)}#mic.on{background:radial-gradient(circle,#ff6b6b,#c0392b);animation:rec 1s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 26px #14b88a00}100%{box-shadow:0 0 0 0 #14b88a00}}@keyframes rec{50%{box-shadow:0 0 0 24px #ff6b6b22}}
+#cd{position:absolute;font:700 5rem Kufi;color:var(--gold);inset:0;display:none;place-items:center;background:#031f1ccc;border-radius:22px;z-index:2}
+.bar{height:6px;background:#031f1c;border-radius:9px;overflow:hidden;margin:.8rem 0}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--g),var(--gold))}
+.center{text-align:center}.mut{color:var(--mut);font-size:.92rem}label.chk{display:flex;gap:.6rem;font-size:.9rem;margin:.6rem 0}
+.leaders{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem;max-width:900px;margin:auto}
+.leader{text-align:center;padding:2rem;border-radius:24px;background:linear-gradient(160deg,#0a4a3d,#052b27);border:1px solid var(--gold)}
+.leader:hover{box-shadow:0 0 50px #e8c46a44;transform:translateY(-6px)}.leader,.brick{transition:.3s}.leader h3{color:var(--gold)}
+.wall{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px;max-width:1000px;margin:1.5rem auto}
+.brick{height:62px;border-radius:8px;border:1px solid #14b88a33;background:#0a3a32;color:var(--mut);display:grid;place-items:center;font-size:.8rem}
+.brick.lit{cursor:pointer;background:linear-gradient(135deg,#14b88a,#0d8a68);color:#fff;border-color:var(--gold);box-shadow:0 0 18px #14b88a88;animation:in .6s both}
+.brick.lit:hover{transform:scale(1.1);z-index:2}.brick.playing{background:linear-gradient(135deg,#f3d98b,#c99a2e);color:#173b2f;box-shadow:0 0 36px #e8c46a;animation:beat .6s infinite alternate}
+@keyframes in{from{opacity:0;transform:scale(.4) rotate(-8deg)}}@keyframes beat{to{transform:scale(1.12)}}
+footer{text-align:center;padding:3rem 6vw;border-top:1px solid #14b88a33;color:var(--mut)}footer a{color:var(--gold)}
+.rv{opacity:0;transform:translateY(40px);transition:1s}.rv.on{opacity:1;transform:none}
+#toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,120px);background:var(--gold);color:#173b2f;padding:.8rem 1.6rem;border-radius:99px;font-weight:700;transition:.4s;z-index:50}#toast.on{transform:translate(-50%,0)}
+@media(max-width:800px){.hero,.two{grid-template-columns:1fr}nav a{display:none}.stats{gap:1.2rem}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style></head><body>
+<div class="ticker"><div id="tk"></div></div>
+<header><a class="logo" href="#home">يا مال العز</a><nav><a href="#home">المبادرة</a><a href="#studio">سجّل رسالتك</a><a href="#leaders">قادتنا</a><a href="#wall">جدار الرسائل</a><button id="snd" title="الصوت">🔊</button></nav></header>
+<section class="hero" id="home"><div class="rv"><h1>يا مال العز</h1><p class="sub">يا مال العز نردّدها.. وجنودنا تجسّدها</p>
+<h3>فكرة المبادرة</h3><p class="mut">منصة صوتية تجمع أسرة المدرسة: الطالبات وأولياء الأمور والمعلمات والإداريات وكل زائر، ليُهدي كلٌّ منهم جنودنا البواسل رسالة صوتية من القلب تُضاف إلى جدار العز.</p>
+<a class="btn gold" href="#studio">سجّل رسالتك الآن 🎙</a><a class="btn out" href="#wall">الاستماع للرسائل</a>
+<div class="stats"><div><b id="n1">0</b><span>رسالة صوتية</span></div><div><b id="n2">0</b><span>ثانية من الرسائل</span></div></div>
+<p class="mut" style="margin-top:1.5rem"><span data-k="region"></span> · <span data-k="school"></span></p></div>
+<div class="visual"><svg class="map" viewBox="0 0 300 240"><path d="M28,62 L92,48 L124,82 L152,96 L192,122 L232,140 L272,150 L286,172 L250,188 L214,192 L198,208 L164,218 L140,200 L120,170 L90,150 L60,122 L40,92 Z"/><circle cx="170" cy="128" r="3"/><circle cx="92" cy="140" r="3"/><circle cx="112" cy="146" r="3"/></svg><span class="flag">🇸🇦</span></div></section>
+<p class="quote rv">درعُ الوطن الحصين</p>
+<section id="studio"><div class="head rv"><h2>استوديو العز</h2><p>لا تتردد في التسجيل، المهم أن يصل صوتك.. قل ما في قلبك لجنودنا.</p></div>
+<div class="card rv" style="position:relative"><div id="cd"></div>
+<label>بصفتي:</label><select id="role"><option>طالبة</option><option>ولية أمر</option><option>معلمة</option><option>إدارية</option><option>حارس / عاملة</option><option>زائر / زائرة</option></select>
+<div class="steps"><div><b>١</b>اضغط زر الميكروفون ضغطة واحدة</div><div><b>٢</b>تحدّث بعد العدّ التنازلي</div><div><b>٣</b>اضغط ■ عند الانتهاء</div></div>
+<div class="rec"><button id="mic" aria-label="تسجيل">🎙</button></div><div class="bar"><i id="bar"></i></div><p class="center mut"><span id="tm">٠</span> / ٣٠ ثانية — اضغط الزر مرة واحدة فقط</p>
+<div id="after" hidden><audio id="pv" controls style="width:100%"></audio><button class="btn out" id="redo">أعد التسجيل</button><button class="btn out" id="del">احذف التسجيل</button>
+<label class="chk"><input type="checkbox" id="ok"> أتعهّد بأن تكون رسالتي لائقة بجنودنا البواسل، وأوافق على نشرها في موقع المبادرة.</label>
+<label class="chk"><input type="checkbox" id="anon"> أفضّل إخفاء اسمي وإظهار رسالتي باسم «من أسرة المدرسة».</label>
+<button class="btn gold" id="send">أرسل رسالتي ♡</button></div></div></section>
+<section id="leaders"><div class="head rv"><h2>قادتنا.. وعزّنا</h2></div><div class="leaders">
+<div class="leader rv"><h3>خادم الحرمين الشريفين</h3><p>الملك سلمان بن عبدالعزيز آل سعود</p></div>
+<div class="leader rv"><h3>صاحب السمو الملكي ولي العهد رئيس مجلس الوزراء</h3><p>الأمير محمد بن سلمان بن عبدالعزيز آل سعود</p></div></div></section>
+<section id="wall"><div class="head rv"><h2>جدار العز</h2><p>أصوات أسرتنا المدرسية لجنودنا البواسل.. استمع لرسائلهم.</p><button class="btn gold" id="all">▶ تشغيل الرسائل كلها</button><p class="mut">اضغط على أي لبنة مضيئة لتستمع إلى رسالتها.. وكل لبنة صوتٌ في سور الوطن</p></div><div class="wall" id="w"></div>
+<p class="mut center">الرسائل محفوظة على هذا الجهاز فقط (انظر الملاحظة في دليل التشغيل).</p></section>
+<footer><p>المدرسة: <span data-k="school"></span> · مديرة المدرسة: <span data-k="principal"></span> · المعلمة: <span data-k="assistant"></span></p><a href="index.html" style="display:inline-block;text-decoration:none;color:#e8c46a;margin-top:1rem"><span style="display:grid;place-items:center;width:64px;height:64px;margin:0 auto .4rem;border-radius:50%;font-size:2rem;background:#0a4a3d;border:1px solid #e8c46a;box-shadow:0 0 20px #e8c46a44">🏆</span>الألعاب والمشاركات والشهادات</a></footer><div id="toast"></div>
+<script>
+const S=window.INITIATIVE_SETTINGS||{},$=i=>document.getElementById(i);
+document.querySelectorAll("[data-k]").forEach(e=>e.textContent=S[e.dataset.k]||"");
+const T=["اللهم احفظ جنودنا البواسل","اللهم انصرهم وسدّد رميهم","حماة الحدود.. لكم منا الدعاء","اللهم احفظ بلادنا آمنة مطمئنة","يا مال العز نردّدها.. وجنودنا تجسّدها","شكرًا لمن يقف على الجبهات حاميًا لهذه البلاد"];
+$("tk").innerHTML=(T.join(" ✦ ")+" ✦ ").repeat(6);
+// sounds
+let AC,mute=false,amb=null;
+function ctx(){if(!AC){const C=window.AudioContext||window.webkitAudioContext;if(!C)return null;AC=new C()}if(AC.state!=="running")AC.resume();return AC}
+function tone(f,d=.2,t="sine",v=.3,w=0){if(mute)return;const c=ctx();if(!c)return;const o=c.createOscillator(),g=c.createGain(),s=c.currentTime+w;o.type=t;o.frequency.value=f;g.gain.setValueAtTime(.0001,s);g.gain.exponentialRampToValueAtTime(v,s+.015);g.gain.exponentialRampToValueAtTime(.0001,s+d);o.connect(g);g.connect(c.destination);o.start(s);o.stop(s+d+.05)}
+const chime=()=>[523,659,784,1046,1318].forEach((f,i)=>tone(f,.6,"triangle",.35,i*.13));
+const fanfare=()=>[392,392,523,659,784].forEach((f,i)=>tone(f,.45,"triangle",.35,i*.2));
+function ambient(){}
+function setMute(m){mute=m;$("snd").textContent=m?"🔇":"🔊";if(amb)amb.g.gain.value=m?0:.06;if(!m&&!amb)ambient()}
+$("snd").onclick=()=>{setMute(!mute);if(!mute)tone(660,.15,"triangle")};
+// splash
+const sp=document.createElement("div");sp.style.cssText="position:fixed;inset:0;z-index:100;display:grid;place-items:center;text-align:center;background:radial-gradient(circle,#0b6a56,#031f1c);transition:opacity .8s";sp.innerHTML='<div><div style="font-size:5rem">🇸🇦</div><h1 style="font-family:Kufi;color:#e8c46a;font-size:3.4rem">يا مال العز</h1><p style="color:#9cc9bd;margin:.5rem 0 1.5rem">يا مال العز نردّدها.. وجنودنا تجسّدها</p><button class="btn gold" id="enter">ادخل المبادرة 🔊</button><p style="color:#9cc9bd;font-size:.85rem;margin-top:1rem">يعمل الموقع بالصوت — ارفع صوت جهازك</p></div>';document.body.appendChild(sp);
+$("enter").onclick=()=>{ctx();fanfare();sp.style.opacity=0;setTimeout(()=>sp.remove(),800)};
+["pointerdown","keydown"].forEach(e=>addEventListener(e,()=>{if(AC&&AC.state!=="running")AC.resume()}));
+document.addEventListener("click",e=>{if(e.target.closest("a,.btn,.leader"))tone(660,.12,"triangle",.3)});
+document.addEventListener("mouseover",e=>{const t=e.target.closest(".brick.lit,.leader,.btn");if(t&&t!==document._h){document._h=t;tone(t.classList.contains("brick")?900:520,.07,"sine",.15)}});
+function toast(m){const t=$("toast");t.textContent=m;t.classList.add("on");setTimeout(()=>t.classList.remove("on"),3200)}
+// reveal
+const io=new IntersectionObserver(a=>a.forEach(x=>{if(x.isIntersecting&&!x.target.classList.contains("on")){x.target.classList.add("on");tone(700,.18,"sine",.12)}}),{threshold:.15});document.querySelectorAll(".rv").forEach(e=>io.observe(e));
+// db
+const dbp=new Promise((r,j)=>{const q=indexedDB.open("amal",1);q.onupgradeneeded=()=>q.result.createObjectStore("m",{keyPath:"id",autoIncrement:true});q.onsuccess=()=>r(q.result);q.onerror=j});
+const tx=async(m,f)=>{const d=await dbp;return new Promise(r=>{const s=d.transaction("m",m).objectStore("m"),q=f(s);q.onsuccess=()=>r(q.result)})};
+const ar=n=>String(n).replace(/\d/g,d=>"٠١٢٣٤٥٦٧٨٩"[d]);
+function count(el,to){let c=0;const st=Math.max(1,Math.ceil(to/30));const i=setInterval(()=>{c=Math.min(to,c+st);el.textContent=ar(c);if(c>=to)clearInterval(i)},30)}
+let cur=null,au=new Audio(),queue=[];
+async function render(){const all=await tx("readonly",s=>s.getAll())||[];count($("n1"),all.length);count($("n2"),all.reduce((a,b)=>a+(b.dur||0),0));
+const w=$("w");w.innerHTML="";const N=Math.max(24,all.length+6);
+for(let i=0;i<N;i++){const b=document.createElement("button");b.className="brick";const m=all[i];if(m){b.classList.add("lit");b.style.animationDelay=i*.05+"s";b.textContent="🔊 "+(m.anon?"أسرة المدرسة":m.role);b.onclick=()=>play(m,b)}else b.disabled=true;w.appendChild(b)}}
+function play(m,b,next){document.querySelectorAll(".playing").forEach(x=>x.classList.remove("playing"));au.pause();URL.revokeObjectURL(au.src);au=new Audio(URL.createObjectURL(m.blob));b.classList.add("playing");tone(880,.1,"triangle");au.onended=()=>{b.classList.remove("playing");next&&next()};au.play()}
+$("all").onclick=()=>{const bs=[...document.querySelectorAll(".brick.lit")];if(!bs.length)return toast("لا توجد رسائل بعد، كن أول من يسجّل 🎙");tx("readonly",s=>s.getAll()).then(all=>{let i=0;const go=()=>{if(i<all.length){const k=i++;play(all[k],bs[k],go)}};go()})};
+// recorder
+let mr,chunks=[],blob=null,sec=0,tmr,t0;
+const reset=()=>{blob=null;$("after").hidden=true;$("ok").checked=$("anon").checked=false;$("bar").style.width="0";$("tm").textContent="٠"};
+async function start(){let st;try{st=await navigator.mediaDevices.getUserMedia({audio:true})}catch(e){return toast("تعذّر الوصول للميكروفون — اسمحي بالإذن من المتصفح")}
+const cd=$("cd");cd.style.display="grid";for(const n of [3,2,1]){cd.textContent=ar(n);tone(440,.2,"sine",.2);await new Promise(r=>setTimeout(r,900))}cd.style.display="none";tone(880,.4,"triangle",.4);
+chunks=[];mr=new MediaRecorder(st);mr.ondataavailable=e=>chunks.push(e.data);
+mr.onstop=()=>{st.getTracks().forEach(t=>t.stop());clearInterval(tmr);$("mic").classList.remove("on");$("mic").textContent="🎙";sec=Math.round((Date.now()-t0)/1000);blob=new Blob(chunks,{type:mr.mimeType});$("pv").src=URL.createObjectURL(blob);$("after").hidden=false;tone(520,.2,"triangle")};
+mr.start();t0=Date.now();$("mic").classList.add("on");$("mic").textContent="■";
+tmr=setInterval(()=>{const s=(Date.now()-t0)/1000;$("tm").textContent=ar(Math.floor(s));$("bar").style.width=Math.min(100,s/30*100)+"%";if(s>=30)mr.stop()},200)}
+$("mic").onclick=()=>{if(mr&&mr.state==="recording")mr.stop();else{reset();start()}};
+$("redo").onclick=()=>{reset();start()};$("del").onclick=()=>{reset();toast("تم حذف التسجيل")};
+$("send").onclick=async()=>{if(!blob)return;if(!$("ok").checked)return toast("يلزم الموافقة على التعهّد أولًا");
+await tx("readwrite",s=>s.add({role:$("role").value,anon:$("anon").checked,dur:sec,blob,t:Date.now()}));reset();chime();toast("تم اعتماد رسالتك وإضافتها إلى جدار العز — جزاك الله خيرًا");await render();location.hash="wall"};
+render();
+</script></body></html>

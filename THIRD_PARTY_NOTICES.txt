@@ -1,0 +1,12 @@
+QR Code Generator for JavaScript v1.4.4
+Copyright (c) 2009 Kazuhiko Arase
+MIT license; bundled unmodified in assets/qrcode.js, which contains the license notice.
+Source: https://github.com/kazuhikoarase/qrcode-generator
+
+Noto Sans Arabic and Noto Kufi Arabic fonts
+Copyright The Noto Project Authors. SIL Open Font License 1.1.
+Bundled fonts are unmodified. Font names are not used to endorse this initiative.
+Source: https://github.com/notofonts/arabic
+
+Media reference: https://maharatmob.com/yamal?c=Y83147
+Video, audio tracks and visual reference assets were included at the user's request. Their rights remain with their respective owners. Web Audio effects are generated using the reference frequencies and timings.
